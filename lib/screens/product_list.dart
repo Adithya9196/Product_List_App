@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_interview/Model/ProductModel.dart';
+import 'package:flutter_interview/Model/product_model.dart';
 import 'package:flutter_interview/repo/dio.dart';
 
 class ProductPage extends StatefulWidget {
